@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Flaxitup</title>
+  <meta name="description" content="Flaxitup has been serving healthy, plant-forward food in Mumbai and Bangalore since 2016.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="sticky top-0 z-30 border-b border-[var(--border)]/70 backdrop-blur" style="background: rgba(251,249,244,0.85);">
+    <div class="container mx-auto max-w-6xl px-4 flex h-16 items-center justify-between gap-4">
+      <a href="/" class="text-lg font-semibold tracking-tight">Flaxitup</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="/" class="rounded-full px-3 py-1.5 muted hover:text-[var(--fg)]">Home</a>
+        <a href="/menu" class="rounded-full px-3 py-1.5 muted hover:text-[var(--fg)]">Menu</a>
+        <a href="/about" class="rounded-full px-3 py-1.5 text-[var(--fg)] bg-[var(--accent)]">About</a>
+        <a href="/contact" class="rounded-full px-3 py-1.5 muted hover:text-[var(--fg)]">Contact</a>
+      </nav>
+      <a href="https://order.flaxitup.com" target="_blank" rel="noreferrer" class="btn-primary">Order now</a>
+    </div>
+  </header>
+
+  <main class="container mx-auto max-w-6xl px-4 py-16">
+    <article class="prose">
+      <h1 class="display text-4xl md:text-5xl font-semibold mb-8">About Flaxitup</h1>
+
+      <p>Flaxitup has been serving healthy, plant-forward food in Mumbai and Bangalore since 2016. We started with one kitchen, a short menu, and a simple idea: that eating well shouldn't mean giving up flavour or convenience. Almost a decade later that's still the brief.</p>
+
+      <p>Our menu is built around whole ingredients — leafy greens, ancient grains, cold-pressed oils, fresh herbs, lean proteins for those who want them. Every meal is cooked fresh each morning. Nothing is pre-frozen, nothing is reheated. Sauces, dressings, hummus, pesto — all made in-house.</p>
+
+      <p>You'll find us behind the salads, super bowls, wraps and cold-pressed juices that arrive at your door from Swiggy, Zomato, or our own ordering platform. Same kitchen, same food, whichever app you use.</p>
+
+      <h2>What we cook</h2>
+      <ul>
+        <li>Signature salads and grain super bowls</li>
+        <li>Whole-wheat wraps and toasted sandwiches</li>
+        <li>Healthy pastas — durum wheat, pesto, cold-pressed olive oil</li>
+        <li>Cold-pressed juices: slow-pressed, no preservatives, no added sugar</li>
+        <li>Plant-based snacks — vegan, gluten- and lactose-free options throughout</li>
+      </ul>
+
+      <h2>Where to find us</h2>
+      <p>Our flagship kitchen is in Lower Parel, Mumbai. We deliver across Mumbai and Bangalore via our own delivery, Swiggy, and Zomato. Visit our <a href="/contact">contact page</a> for the full address and hours.</p>
+
+      <h2>Get in touch</h2>
+      <p>Questions, feedback, corporate orders — drop us a line on <a href="mailto:info@flaxitup.com">info@flaxitup.com</a> or <a href="tel:+919807537537">+91 98075 37537</a>.</p>
+    </article>
+  </main>
+
+  <footer class="border-t border-[var(--border)]/70 mt-8" style="background: rgba(244, 236, 225, 0.3);">
+    <div class="container mx-auto max-w-6xl px-4 py-12 grid gap-8 md:grid-cols-4">
+      <div>
+        <p class="text-lg font-semibold">Flaxitup</p>
+        <p class="muted text-sm mt-1">Real food. Real flavour. Served fresh.</p>
+      </div>
+      <div class="text-sm space-y-1">
+        <p class="text-xs uppercase tracking-wider font-medium">Visit</p>
+        <p class="muted">Gala No 12, 1st Floor, Laxmi Industrial Premises CHS Ltd, Shankar Rao Naram Path, Lower Parel, Mumbai 400013</p>
+        <p class="muted">9:00 AM – 11:30 PM, daily</p>
+      </div>
+      <div class="text-sm space-y-1">
+        <p class="text-xs uppercase tracking-wider font-medium">Reach us</p>
+        <a href="tel:+919807537537" class="block muted hover:text-[var(--fg)]">+91 98075 37537</a>
+        <a href="mailto:info@flaxitup.com" class="block muted hover:text-[var(--fg)]">info@flaxitup.com</a>
+      </div>
+      <div class="text-sm space-y-1">
+        <p class="text-xs uppercase tracking-wider font-medium">Policies</p>
+        <a href="/privacy" class="block muted hover:text-[var(--fg)]">Privacy Policy</a>
+        <a href="/terms" class="block muted hover:text-[var(--fg)]">Terms & Conditions</a>
+        <a href="/refunds" class="block muted hover:text-[var(--fg)]">Refund & Cancellation</a>
+        <a href="/shipping" class="block muted hover:text-[var(--fg)]">Shipping & Delivery</a>
+      </div>
+    </div>
+    <div class="border-t border-[var(--border)]/70">
+      <div class="container mx-auto max-w-6xl px-4 py-4 text-xs muted flex flex-wrap gap-3 justify-between">
+        <p>© <span id="year"></span> Flax Foods. All rights reserved.</p>
+        <div class="flex gap-3">
+          <a href="https://instagram.com/flaxitup" target="_blank" rel="noreferrer" class="hover:text-[var(--fg)]">Instagram</a>
+          <a href="https://facebook.com/flaxitup" target="_blank" rel="noreferrer" class="hover:text-[var(--fg)]">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
